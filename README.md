@@ -9,7 +9,6 @@
 * **Landing Page Interaktif:** Dilengkapi komponen pratinjau soal langsung (*Live Mini Preview*) sebelum siswa masuk ke halaman kuis penuh.
 * **Kuis 8 Pertanyaan Kontekstual:** Pertanyaan berbasis skenario keseharian siswa (suasana kelas, teknologi, presentasi, persiapan ujian) dengan indikator progres real-time.
 * **Navigasi Soal Fleksibel:** Mendukung perpindahan antar soal (*Kembali* & *Lanjut*) dengan penyimpanan jawaban otomatis.
-* **Form Data Siswa & Mode Demo:** Dilengkapi tombol **Isi Data Dummy** untuk mempercepat proses pengujian alur pengisian data sebelum hasil ditampilkan.
 * **Analisis & Rekomendasi Gaya Belajar:** Menghitung persentase kecenderungan **Visual**, **Auditory**, dan **Kinesthetic** secara otomatis dan menampilkan tips belajar yang sesuai.
 * **Desain Neo-Brutalist Sekolah:** Menggunakan palet warna khusus yang ramah di mata dengan aksen garis tegas dan bayangan offset.
 

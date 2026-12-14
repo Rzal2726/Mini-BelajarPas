@@ -1,27 +1,40 @@
-# Redux Toolkit TypeScript Example
+# 🎓 BelajarPas — Aplikasi Kuis Gaya Belajar Siswa
 
-This example shows how to integrate Next.js with [Redux Toolkit](https://redux-toolkit.js.org).
+**BelajarPas** adalah aplikasi web kuis interaktif berbasis **Next.js** dan **Tailwind CSS v4** yang membantu siswa mengenali gaya belajar dominan mereka (**Visual**, **Auditory**, atau **Kinesthetic**) beserta rekomendasi strategi belajar yang paling efektif.
 
-**Redux Toolkit**(also known as "RTK" for short) provides a standardized way to write Redux logic. It includes utilities that help simplify many common use cases, including [store setup](https://redux-toolkit.js.org/api/configureStore), [creating reducers and writing immutable update logic](https://redux-toolkit.js.org/api/createreducer), and even [creating entire "slices" of state at once](https://redux-toolkit.js.org/api/createslice). This example showcases each of these features in conjunction with Next.js.
+---
 
-## Deploy Your Own
+## ✨ Fitur Utama
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/next.js/tree/canary/examples/with-redux&project-name=with-redux&repository-name=with-redux)
+* **Landing Page Interaktif:** Dilengkapi komponen pratinjau soal langsung (*Live Mini Preview*) sebelum siswa masuk ke halaman kuis penuh.
+* **Kuis 8 Pertanyaan Kontekstual:** Pertanyaan berbasis skenario keseharian siswa (suasana kelas, teknologi, presentasi, persiapan ujian) dengan indikator progres real-time.
+* **Navigasi Soal Fleksibel:** Mendukung perpindahan antar soal (*Kembali* & *Lanjut*) dengan penyimpanan jawaban otomatis.
+* **Form Data Siswa & Mode Demo:** Dilengkapi tombol **Isi Data Dummy** untuk mempercepat proses pengujian alur pengisian data sebelum hasil ditampilkan.
+* **Analisis & Rekomendasi Gaya Belajar:** Menghitung persentase kecenderungan **Visual**, **Auditory**, dan **Kinesthetic** secara otomatis dan menampilkan tips belajar yang sesuai.
+* **Desain Neo-Brutalist Sekolah:** Menggunakan palet warna khusus yang ramah di mata dengan aksen garis tegas dan bayangan offset.
 
-## How to Use
+---
 
-Execute [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app) with [npm](https://docs.npmjs.com/cli/init), [Yarn](https://yarnpkg.com/lang/en/docs/cli/create/), or [pnpm](https://pnpm.io) to bootstrap the example:
+## 🎨 Palet Warna
 
-```bash
-npx create-next-app --example with-redux with-redux-app
-```
+Aplikasi ini menggunakan token warna kustom di `globals.css`:
 
-```bash
-yarn create next-app --example with-redux with-redux-app
-```
+| Token | Hex | Peran UI |
+| :--- | :--- | :--- |
+| `--color-quiz-bg` | `#F8F9FA` | Latar belakang utama halaman |
+| `--color-quiz-surface` | `#FFFFFF` | Permukaan kartu soal & form |
+| `--color-quiz-primary` | `#729EA1` | Tombol utama, progres bar, opsi aktif |
+| `--color-quiz-success` | `#B5BD89` | Indikator terjawab, hasil positif, badge aktif |
+| `--color-quiz-accent` | `#E4572E` | Tombol selesai, CTA utama, sorotan judul |
+| `--color-quiz-ink` | `#1E293B` | Teks utama dan garis tepi kartu |
 
-```bash
-pnpm create next-app --example with-redux with-redux-app
-```
+---
 
-Deploy it to the cloud with [Vercel](https://vercel.com/new?utm_source=github&utm_medium=readme&utm_campaign=next-example) ([Documentation](https://nextjs.org/docs/deployment)).
+## 🛠️ Teknologi yang Digunakan
+
+* **Framework:** Next.js (App Router)
+* **Bahasa:** TypeScript
+* **Styling:** Tailwind CSS v4 (`@tailwindcss/postcss`)
+* **State Management:** React Hooks (`useState`, `useEffect`)
+
+---

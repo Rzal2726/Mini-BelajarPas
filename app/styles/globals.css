@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-quiz-bg: #F8F9FA;
+  --color-quiz-surface: #FFFFFF;
+  --color-quiz-primary: #729EA1;
+  --color-quiz-primary-dark: #5A8487;
+  --color-quiz-success: #B5BD89;
+  --color-quiz-accent: #E4572E;
+  --color-quiz-ink: #1E293B;
+}
+html,
+body {
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}

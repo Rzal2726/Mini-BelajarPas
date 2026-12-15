@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Demo } from "./components/demo/Demo";
 import { LandingDemoCard } from "./components/demo/LandingCard";
-
+import { ChatBubbleLeftEllipsis } from "@deemlol/next-icons";
 export const metadata: Metadata = {
   title: "BelajarPas - Temukan Gaya Belajar Terbaikmu",
   description:
@@ -83,21 +83,23 @@ const SOLUTIONS = [
 
 export default function IndexPage() {
   return (
-    <main className="min-h-screen bg-quiz-bg text-quiz-ink pb-16">
+    <main className="min-h-screen bg-quiz-bg text-quiz-ink pb-16 px-4">
       {/* Hero Section with Interactive Demo Card */}
       <section className="mx-auto max-w-5xl px-4 pt-8 pb-12 flex flex-col items-center justify-center text-center text-white ">
         <div className="text-center max-w-2xl mx-auto mb-6">
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-800 leading-tight">
-            Belajar Lebih Efektif dengan Cara yang{" "}
+            Berhenti Memaksakan Cara Belajar Orang Lain. Temukan Gaya Belajar
+            yang Paling{" "}
             <span className="text-quiz-accent underline decoration-wavy decoration-quiz-primary underline-offset-4">
               Pas
-            </span>
+            </span>{" "}
+            Buatmu.
           </h1>
 
           <p className="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
-            Setiap siswa menyerap pelajaran dengan cara berbeda. Kenali gaya
-            belajarmu sekarang dan berhenti membuang waktu dengan metode yang
-            kurang cocok.
+            Jawab sekitar 8 pertanyaan singkat untuk mengetahui tipe gaya
+            belajarmu yang sebenarnya, lengkap dengan tips belajar praktis
+            khusus untuk siswa dan mahasiswa.
           </p>
         </div>
         <Link
@@ -112,7 +114,7 @@ export default function IndexPage() {
 
       {/* 1. Pain Section: Compact Empathy Banner + Stacked Rows */}
       <section className="mx-auto max-w-5xl px-4 py-4">
-        <div className="rounded-3xl border-2 border-slate-700 bg-quiz-accent/10 p-6 sm:p-8 shadow-[4px_4px_0px_0px_rgba(51,65,85,1)]">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 rounded-3xl border-2 border-slate-700 bg-quiz-accent/10 p-6 sm:p-8 shadow-[4px_4px_0px_0px_rgba(51,65,85,1)]">
           <div className="max-w-2xl mb-6">
             <span className="inline-block rounded-full border border-quiz-accent bg-white px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-quiz-accent mb-2">
               Pernah Mengalami Ini?
@@ -122,7 +124,7 @@ export default function IndexPage() {
             </h2>
           </div>
 
-          <div className="flex flex-col gap-3">
+          <div className="grid grid-cols-1 gap-3">
             {PAINS.map((pain, idx) => (
               <div
                 key={idx}
@@ -163,7 +165,7 @@ export default function IndexPage() {
           </div>
 
           {/* Right Stacked Solution Highlights */}
-          <div className="md:col-span-7 flex flex-col gap-4">
+          <div className="md:col-span-7 grid grid-cols-2 gap-4">
             {SOLUTIONS.map((item, idx) => (
               <div
                 key={idx}
@@ -217,6 +219,37 @@ export default function IndexPage() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-4xl px-4 py-10">
+        <figure className="flex flex-col items-center justify-center relative overflow-hidden rounded-2xl border-2 border-slate-700 bg-white p-6 sm:p-10 shadow-[5px_5px_0px_0px_rgba(51,65,85,1)]">
+          <ChatBubbleLeftEllipsis className="w-12 h-12" />
+
+          {/* Quote Text */}
+          <blockquote className="text-left text-lg sm:text-2xl font-extrabold tracking-tight text-slate-800 leading-relaxed mb-6">
+            “Baru sadar ternyata aku tipe{" "}
+            <span className="text-quiz-accent underline decoration-wavy decoration-quiz-primary underline-offset-4">
+              auditori
+            </span>{" "}
+            - begitu ganti cara belajar dengan rekam ringkasan suara sendiri,
+            materi kuliah jauh lebih gampang nempel!”
+          </blockquote>
+
+          {/* Author Footer */}
+          <figcaption className="flex items-center gap-3.5 pt-5 border-t-2 border-slate-100">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-slate-700 bg-quiz-accent text-sm font-extrabold text-white shadow-[2px_2px_0px_0px_rgba(51,65,85,1)]">
+              RZ
+            </div>
+            <div className="text-left">
+              <div className="text-sm sm:text-base font-extrabold text-slate-800 leading-tight">
+                Rizal
+              </div>
+              <div className="text-xs sm:text-sm font-semibold text-slate-500">
+                Mahasiswa Sistem Informasi
+              </div>
+            </div>
+          </figcaption>
+        </figure>
+      </section>
+
       {/* Bottom Call-To-Action Banner */}
       <section className="mx-auto max-w-5xl px-4 mt-8">
         <div className="relative overflow-hidden rounded-2xl border-2 border-slate-700 bg-quiz-primary p-8 sm:p-10 text-center text-white shadow-[5px_5px_0px_0px_rgba(51,65,85,1)]">
@@ -238,8 +271,7 @@ export default function IndexPage() {
 
       {/* Footer */}
       <footer className="mx-auto max-w-5xl px-4 mt-14 text-center text-xs font-semibold text-slate-500">
-        © {new Date().getFullYear()} BelajarPas - Platform Kuis Gaya Belajar
-        Siswa
+        © {new Date().getFullYear()} BelajarPas
       </footer>
     </main>
   );

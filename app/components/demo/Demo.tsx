@@ -35,7 +35,7 @@ export const Demo = () => {
 
   return (
     <div className="w-full flex items-center justify-center p-4">
-      <div className="relative w-full max-w-5xl overflow-hidden rounded-2xl bg-white p-8 shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] border-2 border-slate-700 transition-all duration-300">
+      <div className="relative w-full max-w-6xl overflow-hidden rounded-2xl bg-white p-8 shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] border-2 border-slate-700 transition-all duration-300">
         {/* Decorative top accent bar */}
         <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-[#729EA1] via-[#B5BD89] to-[#E4572E]" />
 

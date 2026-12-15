@@ -41,7 +41,7 @@ export const QuizResult = ({
   const router = useRouter();
   return (
     <div className="min-h-screen flex items-center justify-center p-4 w-full">
-      <div className="relative w-full max-w-5xl overflow-hidden rounded-2xl bg-quiz-surface p-6 sm:p-6 shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] border-2 border-slate-700 text-center">
+      <div className="relative w-full max-w-6xl overflow-hidden rounded-2xl bg-quiz-surface p-6 sm:p-6 shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] border-2 border-slate-700 text-center">
         <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-quiz-primary via-quiz-success to-quiz-accent" />
 
         <span

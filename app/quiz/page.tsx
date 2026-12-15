@@ -156,7 +156,7 @@ export default function QuizPage() {
 
   return (
     <div className="min-h-screen flex flex-col items-center justify-center p-4">
-      <div className="relative w-full max-w-5xl overflow-hidden rounded-2xl bg-quiz-surface p-4 sm:p-8 shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] border-2 border-slate-700">
+      <div className="relative w-full max-w-6xl overflow-hidden rounded-2xl bg-quiz-surface p-4 sm:p-8 shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] border-2 border-slate-700">
         {/* Top gradient bar matching Demo page */}
         <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-quiz-primary via-quiz-success to-quiz-accent" />
 

@@ -80,7 +80,26 @@ const SOLUTIONS = [
     bg: "bg-quiz-secondary/15",
   },
 ];
-
+const learningStyles = [
+  {
+    label: "Visual",
+    desc: "Belajar lewat gambar & diagram",
+    color: "bg-[#729EA1] border-slate-700",
+    icon: "👁️",
+  },
+  {
+    label: "Auditory",
+    desc: "Belajar lewat suara & diskusi",
+    color: "bg-[#B5BD89] border-slate-700",
+    icon: "🎧",
+  },
+  {
+    label: "Kinesthetic",
+    desc: "Belajar lewat praktik langsung",
+    color: "bg-[#E4572E] border-slate-700",
+    icon: "✋",
+  },
+];
 export default function IndexPage() {
   return (
     <main className="min-h-screen bg-quiz-bg text-quiz-ink pb-16 px-4 shadow-[6px_6px_0px_0px_rgba(51,65,85,1)]">
@@ -108,12 +127,38 @@ export default function IndexPage() {
         >
           Coba Kuis Sekarang →
         </Link>
+        <p className="mt-4 text-slate-500 text-base sm:text-sm leading-relaxed">
+          Hanya ±2 menit • Langsung dapat tips belajar personal.
+        </p>
         {/* Your Existing Demo Card */}
         {/* <LandingDemoCard /> */}
       </section>
 
+      {/* Learning Style Preview Pills */}
+      <section className="mx-auto max-w-6xl px-4 py-4">
+        <div className="max-w-6xl mb-6">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-800 leading-snug text-center">
+            Gaya Belajar Utama yang Akan Kamu Temukan di Kuis Ini
+          </h2>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-8">
+          {learningStyles.map((style) => (
+            <div
+              key={style.label}
+              className={`text-white flex flex-col items-center text-center p-3 rounded-xl border transition-transform duration-200 hover:-translate-y-1 ${style.color} shadow-[4px_4px_0px_0px_rgba(51,65,85,1)]`}
+            >
+              <span className="text-2xl mb-1">{style.icon}</span>
+              <span className="font-bold text-sm">{style.label}</span>
+              <span className="text-[11px] opacity-85 mt-0.5 leading-tight">
+                {style.desc}
+              </span>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* 1. Pain Section: Compact Empathy Banner + Stacked Rows */}
-      <section className="mx-auto max-w-5xl px-4 py-4">
+      <section className="mx-auto max-w-6xl px-4 py-4">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 rounded-3xl border-2 border-slate-700 bg-quiz-accent/10 p-6 sm:p-8 shadow-[4px_4px_0px_0px_rgba(51,65,85,1)]">
           <div className="max-w-2xl mb-6">
             <span className="inline-block rounded-full border border-quiz-accent bg-white px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-quiz-accent mb-2">
@@ -128,7 +173,7 @@ export default function IndexPage() {
             {PAINS.map((pain, idx) => (
               <div
                 key={idx}
-                className="flex items-start gap-4 rounded-2xl border-2 border-slate-700 bg-white p-4"
+                className="flex items-start gap-4 rounded-2xl border-2 border-slate-700 bg-white p-4 shadow-[4px_4px_0px_0px_rgba(51,65,85,1)] transition-transform hover:-translate-y-1"
               >
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border-2 border-slate-700 bg-quiz-bg text-xl">
                   {pain.icon}
@@ -148,7 +193,7 @@ export default function IndexPage() {
       </section>
 
       {/* 2. Solution Section: Asymmetric 2-Column Split */}
-      <section className="mx-auto max-w-5xl px-4 py-10">
+      <section className="mx-auto max-w-6xl px-4 py-10">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
           {/* Left Featured Intro */}
           <div className="md:col-span-5 text-left">
@@ -169,7 +214,7 @@ export default function IndexPage() {
             {SOLUTIONS.map((item, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl border-2 border-slate-700 bg-white p-6 shadow-[4px_4px_0px_0px_rgba(114,158,161,1)]"
+                className="rounded-2xl border-2 border-slate-700 bg-white p-6 shadow-[4px_4px_0px_0px_rgba(51,65,85,1)] transition-transform hover:-translate-y-1"
               >
                 {/* <span className="inline-block rounded-lg bg-quiz-primary/15 px-2.5 py-1 text-xs font-extrabold text-[#496e71] mb-2">
                   {item.badge}
@@ -187,7 +232,7 @@ export default function IndexPage() {
       </section>
 
       {/* 3. How It Works Section: 3-Column Step Cards */}
-      <section className="mx-auto max-w-5xl px-4 py-10">
+      <section className="mx-auto max-w-6xl px-4 py-10">
         <div className="text-center mb-8">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-800">
             Cara Kerja <span className="text-quiz-primary">BelajarPas</span>
@@ -219,7 +264,7 @@ export default function IndexPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 py-10">
+      <section className="mx-auto max-w-6xl px-4 py-10">
         <figure className="flex flex-col items-center justify-center relative overflow-hidden rounded-2xl border-2 border-slate-700 bg-white p-6 sm:p-10 shadow-[5px_5px_0px_0px_rgba(51,65,85,1)]">
           <ChatBubbleLeftEllipsis className="w-12 h-12" />
 
@@ -251,7 +296,7 @@ export default function IndexPage() {
       </section>
 
       {/* Bottom Call-To-Action Banner */}
-      <section className="mx-auto max-w-5xl px-4 mt-8">
+      <section className="mx-auto max-w-6xl px-4 mt-8">
         <div className="relative overflow-hidden rounded-2xl border-2 border-slate-700 bg-quiz-primary p-8 sm:p-10 text-center text-white shadow-[5px_5px_0px_0px_rgba(51,65,85,1)]">
           <h2 className="text-2xl sm:text-3xl font-extrabold mb-3">
             Siap Mengetahui Gaya Belajarmu?
@@ -270,7 +315,7 @@ export default function IndexPage() {
       </section>
 
       {/* Footer */}
-      <footer className="mx-auto max-w-5xl px-4 mt-14 text-center text-xs font-semibold text-slate-500">
+      <footer className="mx-auto max-w-6xl px-4 mt-14 text-center text-xs font-semibold text-slate-500">
         © {new Date().getFullYear()} BelajarPas
       </footer>
     </main>

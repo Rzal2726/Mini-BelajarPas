@@ -51,7 +51,7 @@ export const SubmitInfo = ({ onSubmit }: SubmitInfoProps) => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center p-4 bg-quiz-bg w-full">
+    <div className="min-h-screen flex items-center justify-center p-4 w-full">
       <div className="relative w-full max-w-5xl overflow-hidden rounded-2xl bg-quiz-surface p-6 sm:p-8 shadow-xl border-2 border-slate-700">
         {/* Top Palette Accent Strip */}
         <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-quiz-primary via-quiz-success to-quiz-accent" />
@@ -129,7 +129,7 @@ export const SubmitInfo = ({ onSubmit }: SubmitInfoProps) => {
 
           <button
             type="submit"
-            className="mt-2 w-full rounded-xl bg-quiz-accent hover:bg-[#c94722] border-2 border-slate-800 py-3.5 px-6 text-base font-extrabold text-white shadow-[3px_3px_0px_0px_rgba(30,41,59,1)] transition-all active:translate-x-0.5 active:translate-y-0.5 cursor-pointer"
+            className="mt-2 w-full rounded-xl bg-quiz-accent hover:bg-[#c94722] py-3.5 px-6 text-base font-extrabold text-white shadow-[3px_3px_0px_0px_rgba(30,41,59,1)] transition-all active:translate-x-0.5 active:translate-y-0.5 cursor-pointer"
           >
             Tampilkan Hasil Kuis →
           </button>

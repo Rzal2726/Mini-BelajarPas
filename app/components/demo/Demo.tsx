@@ -34,7 +34,7 @@ export const Demo = () => {
   };
 
   return (
-    <div className="w-full flex items-center justify-center p-4 bg-[#F8F9FA]">
+    <div className="w-full flex items-center justify-center p-4">
       <div className="relative w-full max-w-5xl overflow-hidden rounded-2xl bg-white p-8 shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] border-2 border-slate-700 transition-all duration-300">
         {/* Decorative top accent bar */}
         <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-[#729EA1] via-[#B5BD89] to-[#E4572E]" />
@@ -82,7 +82,7 @@ export const Demo = () => {
         <button
           onClick={handleStart}
           disabled={isStarting}
-          className="group relative flex w-full items-center justify-center gap-2 rounded-xl bg-[#729EA1] px-6 py-3.5 text-base font-bold text-white shadow-md transition-all duration-200 hover:bg-[#5A8487] hover:shadow-lg active:scale-[0.98] disabled:opacity-70 cursor-pointer"
+          className="group relative flex w-full items-center justify-center gap-2 rounded-xl bg-[#729EA1] px-6 py-3.5 text-base font-bold text-white shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] transition-all duration-200 hover:bg-[#5A8487] hover:shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] active:scale-[0.98] disabled:opacity-70 cursor-pointer"
         >
           <span>{isStarting ? "Memuat Kuis..." : "Mulai Kuis"}</span>
         </button>

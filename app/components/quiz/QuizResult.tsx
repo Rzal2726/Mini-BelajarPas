@@ -40,7 +40,7 @@ export const QuizResult = ({
 }: QuizResultProps) => {
   const router = useRouter();
   return (
-    <div className="min-h-screen flex items-center justify-center p-4 bg-quiz-bg w-full">
+    <div className="min-h-screen flex items-center justify-center p-4 w-full">
       <div className="relative w-full max-w-5xl overflow-hidden rounded-2xl bg-quiz-surface p-6 sm:p-6 shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] border-2 border-slate-700 text-center">
         <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-quiz-primary via-quiz-success to-quiz-accent" />
 
@@ -85,13 +85,13 @@ export const QuizResult = ({
         <div className="flex flex-col sm:flex-row gap-3">
           <button
             onClick={handleRestart}
-            className="flex-1 rounded-xl border-2 border-slate-200 bg-white px-5 py-3 font-bold text-quiz-ink hover:bg-slate-50 transition cursor-pointer"
+            className="flex-1 rounded-xl bg-white px-5 py-3 font-bold text-quiz-ink hover:bg-slate-50 transition cursor-pointer shadow-[6px_6px_0px_0px_rgba(51,65,85,1)]"
           >
             Ulangi Kuis
           </button>
           <button
             onClick={() => router.push("/")}
-            className="flex-1 rounded-xl bg-quiz-primary hover:bg-quiz-primary-dark px-5 py-3 font-bold text-white shadow-md transition cursor-pointer"
+            className="flex-1 rounded-xl bg-quiz-primary hover:bg-quiz-primary-dark px-5 py-3 font-bold text-white shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] transition cursor-pointer"
           >
             Kembali ke Beranda
           </button>

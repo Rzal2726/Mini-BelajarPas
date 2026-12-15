@@ -155,7 +155,7 @@ export default function QuizPage() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center p-4 bg-quiz-bg ">
+    <div className="min-h-screen flex flex-col items-center justify-center p-4">
       <div className="relative w-full max-w-5xl overflow-hidden rounded-2xl bg-quiz-surface p-4 sm:p-8 shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] border-2 border-slate-700">
         {/* Top gradient bar matching Demo page */}
         <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-quiz-primary via-quiz-success to-quiz-accent" />
@@ -211,7 +211,7 @@ export default function QuizPage() {
             onClick={() =>
               setCurrentQuestionIndex(Math.max(0, currentQuestionIndex - 1))
             }
-            className="flex-1 rounded-xl border-2 border-slate-200 bg-white py-3 px-4 font-bold text-quiz-ink transition-all hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+            className="shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] flex-1 rounded-xl border-2 border-slate-200 bg-white py-3 px-4 font-bold text-quiz-ink transition-all hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
           >
             Kembali
           </button>
@@ -227,7 +227,7 @@ export default function QuizPage() {
                 );
               }
             }}
-            className={`flex-1 rounded-xl py-3 px-4 font-bold text-white shadow-md transition-all active:scale-[0.98] disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer ${
+            className={`flex-1 rounded-xl py-3 px-4 font-bold text-white shadow-[6px_6px_0px_0px_rgba(51,65,85,1)] transition-all active:scale-[0.98] disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer ${
               isLastQuestion
                 ? "bg-quiz-accent hover:bg-[#c94722]"
                 : "bg-quiz-primary hover:bg-quiz-primary-dark"

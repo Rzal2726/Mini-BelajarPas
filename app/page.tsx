@@ -83,7 +83,7 @@ const SOLUTIONS = [
 
 export default function IndexPage() {
   return (
-    <main className="min-h-screen bg-quiz-bg text-quiz-ink pb-16 px-4">
+    <main className="min-h-screen bg-quiz-bg text-quiz-ink pb-16 px-4 shadow-[6px_6px_0px_0px_rgba(51,65,85,1)]">
       {/* Hero Section with Interactive Demo Card */}
       <section className="mx-auto max-w-5xl px-4 pt-8 pb-12 flex flex-col items-center justify-center text-center text-white ">
         <div className="text-center max-w-2xl mx-auto mb-6">
@@ -104,7 +104,7 @@ export default function IndexPage() {
         </div>
         <Link
           href="/demo"
-          className="min-h-[48px] inline-flex items-center gap-2 rounded-xl border-2 border-slate-800 bg-quiz-accent hover:bg-[#c94722] px-7 py-3.5 text-base font-extrabold text-white shadow-[3px_3px_0px_0px_rgba(30,41,59,1)] transition-all active:translate-x-0.5 active:translate-y-0.5"
+          className="min-h-[48px] inline-flex items-center gap-2 rounded-xl bg-quiz-accent hover:bg-[#c94722] px-7 py-3.5 text-base font-extrabold text-white shadow-[3px_3px_0px_0px_rgba(30,41,59,1)] transition-all active:translate-x-0.5 active:translate-y-0.5"
         >
           Coba Kuis Sekarang →
         </Link>
@@ -165,7 +165,7 @@ export default function IndexPage() {
           </div>
 
           {/* Right Stacked Solution Highlights */}
-          <div className="md:col-span-7 grid grid-cols-2 gap-4">
+          <div className="md:col-span-7 grid md:grid-cols-2 sm:grid-cols-1 gap-4">
             {SOLUTIONS.map((item, idx) => (
               <div
                 key={idx}
@@ -262,7 +262,7 @@ export default function IndexPage() {
           </p>
           <Link
             href="/demo"
-            className="inline-flex items-center gap-2 rounded-xl border-2 border-slate-800 bg-quiz-accent hover:bg-[#c94722] px-7 py-3.5 text-base font-extrabold text-white shadow-[3px_3px_0px_0px_rgba(30,41,59,1)] transition-all active:translate-x-0.5 active:translate-y-0.5"
+            className="inline-flex items-center gap-2 rounded-xl bg-quiz-accent hover:bg-[#c94722] px-7 py-3.5 text-base font-extrabold text-white shadow-[3px_3px_0px_0px_rgba(30,41,59,1)] transition-all active:translate-x-0.5 active:translate-y-0.5"
           >
             Coba Kuis Sekarang →
           </Link>

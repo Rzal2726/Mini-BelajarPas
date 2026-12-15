@@ -52,14 +52,14 @@ export const SubmitInfo = ({ onSubmit }: SubmitInfoProps) => {
 
   return (
     <div className="min-h-screen flex items-center justify-center p-4 bg-quiz-bg w-full">
-      <div className="relative w-full max-w-xl overflow-hidden rounded-2xl bg-quiz-surface p-6 sm:p-8 shadow-xl border-2 border-slate-700">
+      <div className="relative w-full max-w-5xl overflow-hidden rounded-2xl bg-quiz-surface p-6 sm:p-8 shadow-xl border-2 border-slate-700">
         {/* Top Palette Accent Strip */}
         <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-quiz-primary via-quiz-success to-quiz-accent" />
 
         {/* Header */}
         <div className="text-center mb-6 pt-1">
-          <span className="inline-flex items-center gap-2 rounded-full border border-quiz-primary/40 bg-quiz-primary/15 px-4 py-1.5 text-xs font-extrabold uppercase tracking-wider text-[#496e71] mb-3">
-            🎉 Kuis Selesai
+          <span className="inline-flex items-center gap-2 rounded-full  bg-quiz-primary px-4 py-1.5 text-xs font-extrabold uppercase tracking-wider text-slate-50 mb-3">
+            Kuis Selesai
           </span>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-quiz-ink">
             Lihat Hasil Gaya Belajarmu

@@ -30,11 +30,62 @@ const STEPS = [
   },
 ];
 
+const PAINS = [
+  {
+    icon: "😴",
+    number: "01",
+    title: "Metode Belajar Tidak Cocok",
+    desc: "Mencatat panjang lebar atau menonton video berjam-jam justru bikin mengantuk karena tidak sesuai dengan cara otakmu menyerap informasi.",
+    bg: "bg-quiz-primary/15",
+  },
+  {
+    icon: "⏳",
+    number: "02",
+    title: "Belajar Keras Tapi Tidak Efektif",
+    desc: "Waktu belajar terbuang percuma di sekolah maupun kampus karena memakai cara yang sama untuk semua mata pelajaran.",
+    bg: "bg-quiz-success/25",
+  },
+  {
+    icon: "🤯",
+    number: "03",
+    title: "Bingung Harus Mulai dari Mana saat Ujian",
+    desc: "Panik mengejar materi tanpa strategi belajar yang sesuai dengan kekuatan dirimu sendiri.",
+    bg: "bg-quiz-accent/15",
+  },
+];
+
+const SOLUTIONS = [
+  {
+    number: "01",
+    title: "Identifikasi Gaya Belajar Akurat",
+    desc: "Mengetahui kecenderungan belajarmu (seperti Visual, Auditori, Read/Write, atau Kinestetik) tanpa tes psikologi yang rumit.",
+    bg: "bg-quiz-primary/15",
+  },
+  {
+    number: "02",
+    title: "Tips Praktis Siap Pakai",
+    desc: "Mendapatkan panduan teknik belajar konkret yang langsung bisa diterapkan untuk tugas sekolah, kuliah, maupun persiapan ujian.",
+    bg: "bg-quiz-success/25",
+  },
+  {
+    number: "03",
+    title: "Materi Lebih Cepat Dipahami",
+    desc: "Menyerap pelajaran dalam waktu lebih singkat karena metode belajar selaras dengan kebiasaan alami dirimu.",
+    bg: "bg-quiz-accent/15",
+  },
+  {
+    number: "04",
+    title: "Cocok untuk Siswa & Mahasiswa",
+    desc: "Dirancang ringan, cepat, dan relevan dengan kebutuhan belajar sehari-hari di kelas maupun kampus.",
+    bg: "bg-quiz-secondary/15",
+  },
+];
+
 export default function IndexPage() {
   return (
     <main className="min-h-screen bg-quiz-bg text-quiz-ink pb-16">
       {/* Hero Section with Interactive Demo Card */}
-      <section className="mx-auto max-w-4xl px-4 pt-8 pb-12">
+      <section className="mx-auto max-w-5xl px-4 pt-8 pb-12 flex flex-col items-center justify-center text-center text-white ">
         <div className="text-center max-w-2xl mx-auto mb-6">
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-800 leading-tight">
             Belajar Lebih Efektif dengan Cara yang{" "}
@@ -42,19 +93,99 @@ export default function IndexPage() {
               Pas
             </span>
           </h1>
+
           <p className="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
             Setiap siswa menyerap pelajaran dengan cara berbeda. Kenali gaya
             belajarmu sekarang dan berhenti membuang waktu dengan metode yang
             kurang cocok.
           </p>
         </div>
-
+        <Link
+          href="/demo"
+          className="min-h-[48px] inline-flex items-center gap-2 rounded-xl border-2 border-slate-800 bg-quiz-accent hover:bg-[#c94722] px-7 py-3.5 text-base font-extrabold text-white shadow-[3px_3px_0px_0px_rgba(30,41,59,1)] transition-all active:translate-x-0.5 active:translate-y-0.5"
+        >
+          Coba Kuis Sekarang →
+        </Link>
         {/* Your Existing Demo Card */}
-        <LandingDemoCard />
+        {/* <LandingDemoCard /> */}
       </section>
 
-      {/* How It Works Section */}
-      <section className="mx-auto max-w-4xl px-4 py-10">
+      {/* 1. Pain Section: Compact Empathy Banner + Stacked Rows */}
+      <section className="mx-auto max-w-5xl px-4 py-4">
+        <div className="rounded-3xl border-2 border-slate-700 bg-quiz-accent/10 p-6 sm:p-8 shadow-[4px_4px_0px_0px_rgba(51,65,85,1)]">
+          <div className="max-w-2xl mb-6">
+            <span className="inline-block rounded-full border border-quiz-accent bg-white px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-quiz-accent mb-2">
+              Pernah Mengalami Ini?
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-800 leading-snug">
+              Sudah Rajin Belajar, Tapi Materi Susah Masuk dan Cepat Lupa?
+            </h2>
+          </div>
+
+          <div className="flex flex-col gap-3">
+            {PAINS.map((pain, idx) => (
+              <div
+                key={idx}
+                className="flex items-start gap-4 rounded-2xl border-2 border-slate-700 bg-white p-4"
+              >
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border-2 border-slate-700 bg-quiz-bg text-xl">
+                  {pain.icon}
+                </span>
+                <div>
+                  <h3 className="text-base font-extrabold text-slate-800">
+                    {pain.title}
+                  </h3>
+                  <p className="text-sm text-slate-600 mt-0.5 leading-relaxed">
+                    {pain.desc}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 2. Solution Section: Asymmetric 2-Column Split */}
+      <section className="mx-auto max-w-5xl px-4 py-10">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+          {/* Left Featured Intro */}
+          <div className="md:col-span-5 text-left">
+            <span className="inline-block rounded-full border-2 border-slate-700 bg-quiz-success px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-slate-900 mb-3">
+              Solusi BelajarPas
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-800 leading-tight mb-3">
+              Pahami Cara Otakmu Bekerja, Buat Belajar Jadi Lebih Ringan
+            </h2>
+            <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Bukan soal seberapa lama kamu duduk di depan buku, tapi seberapa
+              tepat metode yang kamu pakai.
+            </p>
+          </div>
+
+          {/* Right Stacked Solution Highlights */}
+          <div className="md:col-span-7 flex flex-col gap-4">
+            {SOLUTIONS.map((item, idx) => (
+              <div
+                key={idx}
+                className="rounded-2xl border-2 border-slate-700 bg-white p-6 shadow-[4px_4px_0px_0px_rgba(114,158,161,1)]"
+              >
+                {/* <span className="inline-block rounded-lg bg-quiz-primary/15 px-2.5 py-1 text-xs font-extrabold text-[#496e71] mb-2">
+                  {item.badge}
+                </span> */}
+                <h3 className="text-lg font-extrabold text-slate-800 mb-1">
+                  {item.title}
+                </h3>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  {item.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 3. How It Works Section: 3-Column Step Cards */}
+      <section className="mx-auto max-w-5xl px-4 py-10">
         <div className="text-center mb-8">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-800">
             Cara Kerja <span className="text-quiz-primary">BelajarPas</span>
@@ -87,7 +218,7 @@ export default function IndexPage() {
       </section>
 
       {/* Bottom Call-To-Action Banner */}
-      <section className="mx-auto max-w-4xl px-4 mt-8">
+      <section className="mx-auto max-w-5xl px-4 mt-8">
         <div className="relative overflow-hidden rounded-2xl border-2 border-slate-700 bg-quiz-primary p-8 sm:p-10 text-center text-white shadow-[5px_5px_0px_0px_rgba(51,65,85,1)]">
           <h2 className="text-2xl sm:text-3xl font-extrabold mb-3">
             Siap Mengetahui Gaya Belajarmu?
@@ -100,13 +231,13 @@ export default function IndexPage() {
             href="/demo"
             className="inline-flex items-center gap-2 rounded-xl border-2 border-slate-800 bg-quiz-accent hover:bg-[#c94722] px-7 py-3.5 text-base font-extrabold text-white shadow-[3px_3px_0px_0px_rgba(30,41,59,1)] transition-all active:translate-x-0.5 active:translate-y-0.5"
           >
-            Coba Demo Kuis Sekarang →
+            Coba Kuis Sekarang →
           </Link>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="mx-auto max-w-4xl px-4 mt-14 text-center text-xs font-semibold text-slate-500">
+      <footer className="mx-auto max-w-5xl px-4 mt-14 text-center text-xs font-semibold text-slate-500">
         © {new Date().getFullYear()} BelajarPas - Platform Kuis Gaya Belajar
         Siswa
       </footer>

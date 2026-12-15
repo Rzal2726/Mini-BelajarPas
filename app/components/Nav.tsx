@@ -9,8 +9,8 @@ export const Navbar = () => {
   const navLinks = [{ href: "/demo", label: "Buka Demo" }];
 
   return (
-    <header className="top-4 z-50 px-4 mt-4">
-      <nav className="mx-auto flex max-w-4xl items-center justify-between rounded-2xl border-2 border-slate-700 bg-white px-5 py-3 shadow-[4px_4px_0px_0px_rgba(51,65,85,1)]">
+    <header className="sticky absolute top-0 z-50 px-4 py-4 max-w-5xl">
+      <nav className="min-h-[80px] mx-auto flex items-center justify-between rounded-2xl border-2 border-slate-700 bg-white px-5 py-3 shadow-[4px_4px_0px_0px_rgba(51,65,85,1)]">
         {/* Brand Logo */}
         <Link href="/" className="group flex items-center gap-2.5">
           <span className="flex h-9 w-9 items-center justify-center rounded-xl border-2 border-slate-700 bg-quiz-primary text-lg font-extrabold text-white shadow-[2px_2px_0px_0px_rgba(51,65,85,1)] transition-transform group-hover:-rotate-6">

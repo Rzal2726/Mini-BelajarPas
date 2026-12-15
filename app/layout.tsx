@@ -14,8 +14,8 @@ export default function RootLayout({ children }: Props) {
   return (
     <StoreProvider>
       <html lang="en">
-        <body className="bg-slate-50">
-          <section className="flex flex-col">
+        <body className="bg-slate-50 w-full min-h-screen text-slate-800 sm:text-base text-sm">
+          <section className="flex flex-col justify-between min-h-screen w-full max-w-5xl mx-auto">
             <Navbar />
 
             <main className={styles.main}>{children}</main>

@@ -14,6 +14,9 @@ export default function RootLayout({ children }: Props) {
   return (
     <StoreProvider>
       <html lang="en">
+        <head>
+          <link rel="icon" href="icon.tsx" />
+        </head>
         <body className="w-full min-h-screen text-slate-800 sm:text-base text-sm">
           <section className="flex flex-col justify-between min-h-screen w-full">
             <Navbar />

@@ -85,7 +85,7 @@ export default function IndexPage() {
   return (
     <main className="min-h-screen bg-quiz-bg text-quiz-ink pb-16 px-4 shadow-[6px_6px_0px_0px_rgba(51,65,85,1)]">
       {/* Hero Section with Interactive Demo Card */}
-      <section className="mx-auto max-w-5xl px-4 pt-8 pb-12 flex flex-col items-center justify-center text-center text-white ">
+      <section className="mx-auto max-w-6xl px-4 pt-8 pb-12 flex flex-col items-center justify-center text-center text-white ">
         <div className="text-center max-w-2xl mx-auto mb-6">
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-800 leading-tight">
             Berhenti Memaksakan Cara Belajar Orang Lain. Temukan Gaya Belajar
@@ -219,12 +219,12 @@ export default function IndexPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-4xl px-4 py-10">
+      <section className="mx-auto max-w-5xl px-4 py-10">
         <figure className="flex flex-col items-center justify-center relative overflow-hidden rounded-2xl border-2 border-slate-700 bg-white p-6 sm:p-10 shadow-[5px_5px_0px_0px_rgba(51,65,85,1)]">
           <ChatBubbleLeftEllipsis className="w-12 h-12" />
 
           {/* Quote Text */}
-          <blockquote className="text-left text-lg sm:text-2xl font-extrabold tracking-tight text-slate-800 leading-relaxed mb-6">
+          <blockquote className="text-center text-lg sm:text-2xl font-extrabold tracking-tight text-slate-800 leading-relaxed mb-6">
             “Baru sadar ternyata aku tipe{" "}
             <span className="text-quiz-accent underline decoration-wavy decoration-quiz-primary underline-offset-4">
               auditori
